@@ -1,3 +1,5 @@
+![Awesome AI Cyber Incident Response Banner](assets/banner.svg)
+
 # Awesome AI Cyber Incident Response
 
 ## Top AI Cyber Incident Response, DFIR & Autonomous SOAR Ecosystem
