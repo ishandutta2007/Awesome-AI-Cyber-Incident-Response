@@ -67,52 +67,52 @@ The global cyber incident response and AI-driven SOAR/cyber resilience market is
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation, monitoring, and endpoint visibility framework for incident response query packs across Linux, macOS, and Windows.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR, SIEM, file integrity monitoring, and automated active response containment platform.
 
-- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Open-source threat intelligence sharing platform for IOC correlation, threat hunting, and automated clean-room hash/YARA validation.
 
-- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint monitoring, digital forensics, and cyber response platform capable of running live VQL queries across thousands of hosts for rapid triage and containment.
 
-- **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** [![GitHub stars](https://img.shields.io/github/stars/volatilityfoundation/volatility3?style=social&color=white)](https://github.com/volatilityfoundation/volatility3/stargazers)  
+- **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** [![GitHub_Stars](https://img.shields.io/github/stars/volatilityfoundation/volatility3?style=social&color=white)](https://github.com/volatilityfoundation/volatility3/stargazers)  
   Industry-standard open-source memory forensics framework for extracting volatile artifacts, injected malware, and network states from compromised Windows, Linux, and macOS systems.
 
-- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable, open-source Security Incident Response Platform (SIRP) designed for SOC teams to collaborate on investigations, manage observables, and automate response.
 
-- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   General-purpose open-source SOAR platform enabling security teams to build visual incident response workflows, connect threat intelligence APIs, and trigger automated containment actions.
 
-- **[Timesketch](https://github.com/google/timesketch)** [![GitHub stars](https://img.shields.io/github/stars/google/timesketch?style=social&color=white)](https://github.com/google/timesketch/stargazers)  
+- **[Timesketch](https://github.com/google/timesketch)** [![GitHub_Stars](https://img.shields.io/github/stars/google/timesketch?style=social&color=white)](https://github.com/google/timesketch/stargazers)  
   Collaborative open-source forensic timeline analysis tool with AI-assisted anomaly investigation across super-timelines.
 
-- **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
+- **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** [![GitHub_Stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
   High-speed forensic artifact hunting tool built in Rust to rapidly search and correlate Windows event logs, MFT records, and Sigma detection rules during active breaches.
 
-- **[Hayabusa](https://github.com/Yamato-Security/hayabusa)** [![GitHub stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
+- **[Hayabusa](https://github.com/Yamato-Security/hayabusa)** [![GitHub_Stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
   Blazing-fast Sigma-based threat hunting and fast forensics timeline generator for Windows event logs, optimized for rapid incident triage.
 
-- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
+- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub_Stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
   Google's open-source remote live forensics framework designed for scalable incident response, memory/disk artifact collection, and fleet-wide hunting.
 
-- **[Tracecat](https://github.com/TracecatHQ/tracecat)** [![GitHub stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
+- **[Tracecat](https://github.com/TracecatHQ/tracecat)** [![GitHub_Stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
   Open-source AI-native security automation and alert triage platform built as a self-hosted alternative to Tines and Torq.
 
-- **[Cortex (TheHive Project)](https://github.com/TheHive-Project/Cortex)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers)  
+- **[Cortex (TheHive Project)](https://github.com/TheHive-Project/Cortex)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers)  
   Open-source observable analysis and active response engine capable of analyzing hundreds of IOCs at scale and triggering containment responders.
 
-- **[DFIR-IRIS](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+- **[DFIR-IRIS](https://github.com/dfir-iris/iris-web)** [![GitHub_Stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
   Collaborative open-source incident response platform featuring war rooms, evidence timelines, and graph-based AI workflows that automate alert triage and propose responder actions.
 
-- **[SecurityBrewery Catalyst](https://github.com/SecurityBrewery/catalyst)** [![GitHub stars](https://img.shields.io/github/stars/SecurityBrewery/catalyst?style=social&color=white)](https://github.com/SecurityBrewery/catalyst/stargazers)  
+- **[SecurityBrewery Catalyst](https://github.com/SecurityBrewery/catalyst)** [![GitHub_Stars](https://img.shields.io/github/stars/SecurityBrewery/catalyst?style=social&color=white)](https://github.com/SecurityBrewery/catalyst/stargazers)  
   Self-hosted open-source incident response ticketing and SOAR platform built to streamline alert handling, case enrichment, and playbook execution.
 
-- **[Autonomous SOC Lab](https://github.com/sandeepmothukuri/Autonomous-SOC-Lab)** [![GitHub stars](https://img.shields.io/github/stars/sandeepmothukuri/Autonomous-SOC-Lab?style=social&color=white)](https://github.com/sandeepmothukuri/Autonomous-SOC-Lab/stargazers)  
+- **[Autonomous SOC Lab](https://github.com/sandeepmothukuri/Autonomous-SOC-Lab)** [![GitHub_Stars](https://img.shields.io/github/stars/sandeepmothukuri/Autonomous-SOC-Lab?style=social&color=white)](https://github.com/sandeepmothukuri/Autonomous-SOC-Lab/stargazers)  
   Reproducible containerized SOC engineering platform integrating SIEM analytics, automated SOAR playbooks, endpoint DFIR, and AI-driven detection and response.
 
 **Frameworks for building custom systems**: Combine **DFIR-IRIS** or **Tracecat** (case management & AI SOAR) with **Velociraptor** + **Volatility 3** (live endpoint & memory forensics), **MISP** (threat intelligence validation), and **Wazuh** (XDR/SIEM active response) for end-to-end open-source cyber incident response.
