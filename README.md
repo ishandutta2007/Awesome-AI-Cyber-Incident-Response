@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cohesity RecoveryAgent](https://www.cohesity.com/platform/recoveryagent/)**  
-
-  AI-powered cyber recovery orchestration solution that isolates high-anomaly workloads into on-demand clean rooms, scans snapshots with threat intelligence, and automates last-mile recovery workflows.
-
-
-
-- **[Rubrik Annapurna & Cyber Recovery](https://www.rubrik.com/products/cyber-recovery)**  
-
-  Enterprise cyber resilience and AI data readiness platform combining immutable backups, preemptive clean recovery point calculation, and isolated recovery environments for post-attack forensics.
-
-
-
-- **[Commvault Cleanroom Recovery](https://www.commvault.com/cyber-security)**  
-
-  Automated, on-demand isolated recovery environment (IRE) platform enabling continuous cyber readiness testing, YARA/hash threat hunting, forensic staging, and clean production restoration.
-
-
-
-- **[Veeam Data Platform (Cyber Secure)](https://veeam.com)**  
-
-  Data resilience and ransomware recovery suite featuring AI-powered inline malware detection, automated clean-room validation via SureBackup, and orchestrated disaster recovery.
-
-
-
-- **[Semperis](https://semperis.com)**  
-
-  Identity-driven cyber resilience and incident response platform specializing in automated Active Directory and Entra ID forest recovery, compromise assessment, and post-attack remediation.
-
-
-
-- **[CrowdStrike Services (Incident Response)](https://crowdstrike.com)**  
-
-  Elite global incident response, compromise assessment, and adversary remediation services backed by Falcon telemetry and AI-assisted threat hunting.
-
-
-
-- **[Mandiant (Google Cloud)](https://google.com)**  
-
-  Frontline cyber incident response, breach investigation, and threat intelligence consulting powered by Google Threat Intelligence and AI-driven forensic triage.
-
-
-
-- **[Palo Alto Cortex XSOAR](https://paloaltonetworks.com)**  
-
-  Enterprise Security Orchestration, Automation, and Response (SOAR) platform featuring AI-assisted incident lifecycle management, threat intelligence feeds, and thousands of automated playbooks.
-
-
-
-- **[Tines](https://tines.com)**  
-
-  AI-powered workflow orchestration and security automation platform enabling SOC and incident response teams to build resilient, human-in-the-loop remediation pipelines.
-
-
-
-- **[Torq](https://torq.io)**  
-
-  AI-driven hyperautomation platform for security operations that uses autonomous AI agents (Socrates) to investigate alerts, enrich IOCs, and execute incident response workflows.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Cohesity RecoveryAgent](https://www.cohesity.com/platform/recoveryagent/)** | AI-powered cyber recovery orchestration solution that isolates high-anomaly workloads into on-demand clean rooms, scans snapshots with threat intelligence, and automates last-mile recovery workflows. | Starts at ~$200/TB/yr (DataProtect + RecoveryAgent add-on) | 30-day free trial (Cohesity Cloud Services, up to 5TB) |
+| **[Rubrik Annapurna & Cyber Recovery](https://www.rubrik.com/products/cyber-recovery)** | Enterprise cyber resilience and AI data readiness platform combining immutable backups, preemptive clean recovery point calculation, and isolated recovery environments for post-attack forensics. | Starts at ~$150/TB/yr (Enterprise Edition) | 30-day guided proof-of-concept trial (enterprise demo environment) |
+| **[Commvault Cleanroom Recovery](https://www.commvault.com/cyber-security)** | Automated, on-demand isolated recovery environment (IRE) platform enabling continuous cyber readiness testing, YARA/hash threat hunting, forensic staging, and clean production restoration. | Starts at ~$120/TB/yr (Metallic / Commvault Cloud) | 30-day free trial (up to 5TB, no credit card required) |
+| **[Veeam Data Platform (Cyber Secure)](https://veeam.com)** | Data resilience and ransomware recovery suite featuring AI-powered inline malware detection, automated clean-room validation via SureBackup, and orchestrated disaster recovery. | Starts at ~$600/yr (10-workload Universal License pack) | Free Community Edition (up to 10 workloads, forever free) |
+| **[Semperis](https://semperis.com)** | Identity-driven cyber resilience and incident response platform specializing in automated Active Directory and Entra ID forest recovery, compromise assessment, and post-attack remediation. | Starts at ~$5/user/yr (Directory Services Protector) | Purple Knight free forever (AD/Entra ID security assessment) |
+| **[CrowdStrike Services (Incident Response)](https://crowdstrike.com)** | Elite global incident response, compromise assessment, and adversary remediation services backed by Falcon telemetry and AI-assisted threat hunting. | Starts at ~$25,000/engagement (retainer / IR package) | 15-day free trial (Falcon Prevent / Insight, up to 10 endpoints) |
+| **[Mandiant (Google Cloud)](https://google.com)** | Frontline cyber incident response, breach investigation, and threat intelligence consulting powered by Google Threat Intelligence and AI-driven forensic triage. | Starts at ~$30,000/engagement (IR retainer / Google SecOps) | Free tier via Google Threat Intelligence / VirusTotal (500 lookups/day) |
+| **[Palo Alto Cortex XSOAR](https://paloaltonetworks.com)** | Enterprise Security Orchestration, Automation, and Response (SOAR) platform featuring AI-assisted incident lifecycle management, threat intelligence feeds, and thousands of automated playbooks. | Starts at ~$50,000/yr (Hosted SOAR base license) | 30-day free trial (Community Edition, up to 10,000 actions/mo) |
+| **[Tines](https://tines.com)** | AI-powered workflow orchestration and security automation platform enabling SOC and incident response teams to build resilient, human-in-the-loop remediation pipelines. | Starts at ~$12,000/yr (Team plan) | Free Community Edition (up to 3 stories, 500 events/day) |
+| **[Torq](https://torq.io)** | AI-driven hyperautomation platform for security operations that uses autonomous AI agents (Socrates) to investigate alerts, enrich IOCs, and execute incident response workflows. | Starts at ~$15,000/yr (Pro plan) | 14-day free trial (full hyperautomation & Socrates AI access) |
 
 
 
