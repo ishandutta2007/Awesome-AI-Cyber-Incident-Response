@@ -1,18 +1,12 @@
-# Awesome-AI-Cyber-Incident-Response
+# Awesome AI Cyber Incident Response
 
-## Top AI Cyber Incident Response Ecosystem
+## Top AI Cyber Incident Response, DFIR & Autonomous SOAR Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI-Powered Cyber Incident Response, Clean Room Recovery, Autonomous SOAR & DFIR Automation*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI-Powered Cyber Incident Response, Clean Room Ransomware Recovery, Autonomous SOAR & Digital Forensics (DFIR) Automation*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Cyber Incident Response**. These tools automate alert triage and investigation, orchestrate isolated clean-room recovery environments, identify malware-free recovery points using threat intelligence, defend Active Directory/identity infrastructure, and execute AI-assisted Digital Forensics and Incident Response (DFIR) playbooks.
+This repository is the definitive curated directory of **enterprise SaaS platforms** and **open-source GitHub tools** for **AI Cyber Incident Response**. These solutions automate SOC alert triage and breach investigation, orchestrate isolated clean-room recovery environments, identify malware-free recovery points using threat intelligence, defend Active Directory/identity infrastructure, and execute AI-assisted Digital Forensics and Incident Response (DFIR) playbooks.
 
 
 
