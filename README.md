@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global cyber incident response and AI-driven SOAR/cyber resilience market is estimated at **$45B–$55B+ annually** (spanning incident response services, SOAR, and cyber recovery). The sector is **moderately fragmented**: hyperscalers and major security/backup incumbents (Google/Mandiant, Palo Alto Networks, CrowdStrike, Cohesity, Rubrik, Veeam) capture enterprise-wide budgets, while agile AI-native automation and identity-recovery specialists (Torq, Tines, Semperis) win high-growth, best-of-breed workflows.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
