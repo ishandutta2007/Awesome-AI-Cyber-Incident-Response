@@ -154,3 +154,13 @@ Star the repo if you find it useful!
 **Made for incident responders, DFIR analysts, SOC engineers, and cyber resilience teams.**  
 
 Let's make cyber incident response faster, smarter, and more open.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Cyber-Incident-Response&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Cyber-Incident-Response&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Cyber Incident Response**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your security and DFIR community.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
