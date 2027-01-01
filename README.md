@@ -1,6 +1,6 @@
 ![Awesome AI Cyber Incident Response Banner](assets/banner.svg)
 
-# Awesome AI Cyber Incident Response
+# 🛡️ Awesome AI Cyber Incident Response
 
 ## Top AI Cyber Incident Response, DFIR & Autonomous SOAR Ecosystem
 
@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global cyber incident response and AI-driven SOAR/cyber resilience market is estimated at **$45B–$55B+ annually** (spanning incident response services, SOAR, and cyber recovery). The sector is **moderately fragmented**: hyperscalers and major security/backup incumbents (Google/Mandiant, Palo Alto Networks, CrowdStrike, Cohesity, Rubrik, Veeam) capture enterprise-wide budgets, while agile AI-native automation and identity-recovery specialists (Torq, Tines, Semperis) win high-growth, best-of-breed workflows.
 
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global cyber incident response and AI-driven SOAR/cyber resilience market is
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation, monitoring, and endpoint visibility framework for incident response query packs across Linux, macOS, and Windows.
@@ -111,7 +111,7 @@ The global cyber incident response and AI-driven SOAR/cyber resilience market is
 
 **Frameworks for building custom systems**: Combine **DFIR-IRIS** or **Tracecat** (case management & AI SOAR) with **Velociraptor** + **Volatility 3** (live endpoint & memory forensics), **MISP** (threat intelligence validation), and **Wazuh** (XDR/SIEM active response) for end-to-end open-source cyber incident response.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -129,7 +129,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
